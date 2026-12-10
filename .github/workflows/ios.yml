@@ -1,0 +1,1 @@
+{name: ios, on: [push], jobs: {build: {runs-on: macos-latest, steps: [{uses: actions/checkout@v4}, {name: Tests macOS, run: swift test}, {name: Build for iOS Simulator, run: "xcodebuild build -scheme Demo -destination 'generic/platform=iOS Simulator'"}]}}}
